@@ -1,0 +1,17 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="pay" android:enabled="true"
+        android:icon="@drawable/ic_pay" android:shortcutShortLabel="@string/quick_pay">
+        <intent android:action="dev.daybook.pocket.PAY"
+            android:targetPackage="dev.daybook.pocket" android:targetClass="dev.daybook.pocket.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="cash" android:enabled="true"
+        android:icon="@drawable/ic_cash" android:shortcutShortLabel="@string/quick_cash">
+        <intent android:action="dev.daybook.pocket.CASH"
+            android:targetPackage="dev.daybook.pocket" android:targetClass="dev.daybook.pocket.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="receive" android:enabled="true"
+        android:icon="@drawable/ic_receive" android:shortcutShortLabel="@string/quick_receive">
+        <intent android:action="dev.daybook.pocket.RECEIVE"
+            android:targetPackage="dev.daybook.pocket" android:targetClass="dev.daybook.pocket.MainActivity" />
+    </shortcut>
+</shortcuts>
